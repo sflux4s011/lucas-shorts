@@ -30,3 +30,15 @@ python3 tools/make_short.py specs/EXAMPLE.json /tmp/x.mp4   # first run download
 - Caption: 1–2 punchy lines + question + 👇, then 5 hashtags.
 - Slots: 12:00 and 19:00 America/New_York.
 - autoPublish: false (Lucas gets a Metricool push notification and taps to publish; that tap is his approval).
+
+## Daily analytics study (do this BEFORE writing new scripts)
+Pull the last 14 days with Metricool `getAnalyticsDataByMetrics` (brandId 8820647):
+- YouTube Shorts: YTVP02 date/time, YTVP17 title, YTVP06 views, YTVP08 avg view duration, YTVP09 likes, YTVP11 comments, YTVP12 shares
+- TikTok: TKPO02 date/time, TKPO05 description, TKPO07 views, TKPO15 avg time watched, TKPO13 full-watch rate, TKPO16 For You %, TKPO08 likes, TKPO09 comments, TKPO10 shares
+- Instagram Reels: IGRE02 date/time, IGRE03 caption, IGRE23 views, IGRE27 retention, IGRE30 skip rate, IGRE24 avg watch time, IGRE12 saves, IGRE21 shares, IGRE07 comments
+Match each result to its spec via `posts.csv` (date, slot, spec file, title, hook, topic, styles).
+Judge videos by (in order): retention / avg % watched, 3-second skip rate (hook strength), views, shares + saves, comments.
+Append a dated entry to `performance.md`: top and bottom video, what differed (hook type, topic angle, styles, length, palette), and 1–3 concrete changes for the next scripts.
+Then APPLY those changes: reuse winning hook patterns, topics and styles; drop losing ones. Never copy a winner word for word; make a new variation.
+Once a week (Sundays) also write a short weekly summary at the top of `performance.md`.
+After scheduling, append both new posts to `posts.csv`.
