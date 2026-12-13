@@ -1,0 +1,4 @@
+{"title": "Test", "shots": [
+ {"line": "Nobody is coming to save you.", "cap": ["NOBODY IS COMING", "TO *SAVE* YOU"], "style": "kinetic_type", "word": "NOBODY", "pal": "crimson", "v": 1, "num": ["0", "EXCUSES"], "hook": true},
+ {"line": "So build the version of you that saves yourself.", "cap": ["SO BUILD THE YOU", "THAT *SAVES* YOU"], "style": "iso_city", "word": "BUILD", "pal": "midnight_gold", "seed": 3, "t0": 0.6}
+]}
