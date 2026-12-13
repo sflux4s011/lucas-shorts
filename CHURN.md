@@ -28,8 +28,10 @@ python3 tools/make_short.py specs/EXAMPLE.json /tmp/x.mp4   # first run download
 ## Posting (Metricool `createScheduledPost`)
 - providers: instagram (REEL, showReelOnFeed true), youtube (type short, public, madeForKids false, title ends with #shorts), tiktok (PUBLIC_TO_EVERYONE).
 - Caption: 1–2 punchy lines + question + 👇, then 5 hashtags.
-- Slots: 12:00 and 19:00 America/New_York.
-- autoPublish: false (Lucas gets a Metricool push notification and taps to publish; that tap is his approval).
+- Slots: 09:00, 12:00 and 19:00 America/New_York (3 a day).
+- WEEKLY BATCH APPROVAL: create every post with draft: true first (nothing publishes). Message Lucas the full list (day, time, title) with a few videos attached.
+  Only after Lucas replies "yes" in chat for THAT batch, update each draft with updateScheduledPost to draft: false, autoPublish: true.
+  Never publish or auto-publish a batch he has not approved in chat. If he asks to drop or change some videos, do that first.
 
 ## Daily analytics study (do this BEFORE writing new scripts)
 Pull the last 14 days with Metricool `getAnalyticsDataByMetrics` (brandId 8820647):
